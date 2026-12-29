@@ -28,10 +28,12 @@
 Создан с акцентом на удобство, скорость работы, персонализацию и современный интерфейс.
 
 ## 🚀 Возможности
+https://github.com/user-attachments/assets/7c30fd2d-0557-4795-b313-04c6f656efe1
 
-## 🎬 Демонстрация NeChat
 
-<video src="https://raw.githubusercontent.com/nikitswi/Nechat/refs/heads/main/Nechat-demo.mp4" controls width="100%"></video>
+
+
+
 
 ### 💬 Общение
 - Личные и групповые чаты
