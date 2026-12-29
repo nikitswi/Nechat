@@ -8,10 +8,6 @@
 ### Проект продается!
 
 Современный мессенджер для общения, звонков и обмена моментами.
-<div align="center">
-  <video src="https://nechat.nord-engineering.ru:15000/static/video.mp4" controls width="100%" muted playsinline></video>
-</div>
-
 [![Website](https://img.shields.io/badge/Website-nechat--1.ru-087CFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nechat-1.ru)
 ![Platforms](https://img.shields.io/badge/Platforms-iOS%20%7C%20Android%20%7C%20Web-222222?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge)
@@ -32,6 +28,11 @@
 Создан с акцентом на удобство, скорость работы, персонализацию и современный интерфейс.
 
 ## 🚀 Возможности
+
+## 🎬 Демонстрация NeChat
+<div align="center">
+  <video src="https://nechat.nord-engineering.ru:15000/static/video.mp4" controls width="100%" muted playsinline></video>
+</div>
 
 ### 💬 Общение
 - Личные и групповые чаты
