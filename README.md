@@ -42,7 +42,7 @@ https://github.com/user-attachments/assets/7c30fd2d-0557-4795-b313-04c6f656efe1
 - Обмен изображениями, видео и файлами
 - Анимированные стикеры и эмодзи
 - Реакции на сообщения
-  <img width="1039" height="1080" alt="d564fe5d5361496ebb25de0f01190a20" src="https://github.com/user-attachments/assets/83143ea6-c12b-481e-a4d0-1e4b140f967d" />
+  <img width="512" height="512" alt="d564fe5d5361496ebb25de0f01190a20" src="https://github.com/user-attachments/assets/83143ea6-c12b-481e-a4d0-1e4b140f967d" />
 
 
 ### 📞 Звонки
@@ -56,7 +56,7 @@ https://github.com/user-attachments/assets/7c30fd2d-0557-4795-b313-04c6f656efe1
 - Цвета и градиенты
 - Персонализация профиля
 - Современные анимации интерфейса
-  <img width="1143" height="1080" alt="7cd8fe3098dc43b2b8f7f4d1c0c03e3d" src="https://github.com/user-attachments/assets/40f80611-0675-474e-b03d-3bbb6c72f8b3" />
+  <img width="512" height="512" alt="7cd8fe3098dc43b2b8f7f4d1c0c03e3d" src="https://github.com/user-attachments/assets/40f80611-0675-474e-b03d-3bbb6c72f8b3" />
 
 
 ### 🌐 Социальные возможности
@@ -64,7 +64,7 @@ https://github.com/user-attachments/assets/7c30fd2d-0557-4795-b313-04c6f656efe1
 - Истории
 - Комментарии
 - Обмен моментами с друзьями
-  <img width="1158" height="1080" alt="c3bb019f752d4d7cb1150385c90a15ac" src="https://github.com/user-attachments/assets/7906ecfb-531b-49c2-8cae-5bf7d19e1117" />
+  <img width="512" height="512" alt="c3bb019f752d4d7cb1150385c90a15ac" src="https://github.com/user-attachments/assets/7906ecfb-531b-49c2-8cae-5bf7d19e1117" />
 
 
 ### ⚡ Производительность
