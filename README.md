@@ -30,9 +30,8 @@
 ## 🚀 Возможности
 
 ## 🎬 Демонстрация NeChat
-<div align="center">
-  <video src="https://nechat.nord-engineering.ru:15000/static/video.mp4" controls width="100%" muted playsinline></video>
-</div>
+
+<video src="https://raw.githubusercontent.com/nikitswi/Nechat/refs/heads/main/Nechat-demo.mp4" controls width="100%"></video>
 
 ### 💬 Общение
 - Личные и групповые чаты
