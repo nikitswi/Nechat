@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://nechat-1.ru](https://nechat.nord-engineering.ru:15000/static/icons/icon.png" width="120" height="120" alt="NeChat Logo" />
+<img src="https://nechat.nord-engineering.ru:15000/static/icons/icon.png" width="120" height="120" alt="NeChat Logo" />
 
 # NeChat
 
