@@ -8,6 +8,7 @@
 ### Проект продается!
 
 Современный мессенджер для общения, звонков и обмена моментами.
+
 [![Website](https://img.shields.io/badge/Website-nechat--1.ru-087CFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nechat-1.ru)
 ![Platforms](https://img.shields.io/badge/Platforms-iOS%20%7C%20Android%20%7C%20Web-222222?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge)
